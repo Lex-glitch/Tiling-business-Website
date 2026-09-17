@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.cdnfonts.com/css/clash-display');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+    margin: 0;
+    background: #FFFFFF;
+    color: #0F2A5C;
+    font-family: 'Outfit', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+    font-family: 'Clash Display', 'Outfit', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+}
+
+/* Tile pattern overlay used in dark/navy sections */
+.tile-pattern {
+    background-image:
+        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+    background-size: 40px 40px;
+}
+
+.diamond-pattern {
+    background-color: transparent;
+    background-image:
+        repeating-linear-gradient(45deg, rgba(255,255,255,0.05) 0 1px, transparent 1px 28px),
+        repeating-linear-gradient(-45deg, rgba(255,255,255,0.05) 0 1px, transparent 1px 28px);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #F8F9FA; }
+::-webkit-scrollbar-thumb { background: #0F2A5C; }
+
+::selection { background: #E25A1C; color: white; }
+
+@layer base {
+    :root {
+        --background: 0 0% 100%;
+        --foreground: 222 60% 21%;
+        --card: 0 0% 100%;
+        --card-foreground: 222 60% 21%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 222 60% 21%;
+        --primary: 17 79% 49%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 210 20% 96%;
+        --secondary-foreground: 222 60% 21%;
+        --muted: 210 20% 96%;
+        --muted-foreground: 215 16% 47%;
+        --accent: 210 20% 96%;
+        --accent-foreground: 222 60% 21%;
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 214 32% 91%;
+        --input: 214 32% 91%;
+        --ring: 17 79% 49%;
+        --radius: 0rem;
+    }
+}
+
+@layer base {
+    * { @apply border-border; }
+}
+
+/* Masonry */
+.masonry { column-gap: 1.5rem; }
+.masonry > * { break-inside: avoid; margin-bottom: 1.5rem; }
+
+/* Fade-up on load */
+.fade-in { animation: fade-up 0.7s ease-out forwards; opacity: 0; }
+@keyframes fade-up {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}

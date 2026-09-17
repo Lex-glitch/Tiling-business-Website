@@ -1,0 +1,123 @@
+{
+  "theme": "light",
+  "archetype": "Archetype 4: Swiss & High-Contrast mixed with Craftsman Warmth",
+  "brand_identity": {
+    "name": "Groove & Grout",
+    "vibe": "Premium, trustworthy, tactile, craft-oriented",
+    "description": "High-end craftsman portfolio meets local business. Tiling and wooden flooring experts based in Ireland."
+  },
+  "colors": {
+    "primary": "#E25A1C",
+    "primary_hover": "#C84B15",
+    "navy": "#0F2A5C",
+    "navy_light": "#1A3A75",
+    "mid_blue": "#2A7BC2",
+    "background_main": "#FFFFFF",
+    "background_alt": "#F8F9FA",
+    "text_heading": "#0F2A5C",
+    "text_body": "#334155",
+    "border_subtle": "#E2E8F0",
+    "white": "#FFFFFF"
+  },
+  "typography": {
+    "heading_font": "Clash Display",
+    "body_font": "Outfit",
+    "h1": "text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-navy",
+    "h2": "text-2xl sm:text-3xl lg:text-4xl font-medium tracking-tight text-navy",
+    "h3": "text-xl sm:text-2xl font-medium text-navy",
+    "h4": "text-lg sm:text-xl font-medium text-navy",
+    "body_large": "text-lg text-slate-700",
+    "body": "text-base text-slate-600",
+    "small": "text-sm text-slate-500 font-medium tracking-wide uppercase"
+  },
+  "layout_spacing": {
+    "section_padding": "py-20 md:py-32",
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "grid_bento": "grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12",
+    "border_radius": "rounded-none"
+  },
+  "components": {
+    "button_primary": "bg-[#E25A1C] hover:bg-[#C84B15] text-white font-medium px-8 py-4 rounded-none transition-all duration-300 ease-out flex items-center justify-center data-testid='primary-cta'",
+    "button_secondary": "bg-transparent border-2 border-[#0F2A5C] text-[#0F2A5C] hover:bg-[#0F2A5C] hover:text-white font-medium px-8 py-4 rounded-none transition-all duration-300 ease-out data-testid='secondary-cta'",
+    "card_review": "bg-white border border-slate-200 p-8 rounded-none shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col gap-4",
+    "input_field": "w-full border-b-2 border-slate-300 bg-transparent py-3 px-0 focus:outline-none focus:border-[#E25A1C] transition-colors rounded-none placeholder:text-slate-400 text-[#0F2A5C]",
+    "nav_header": "fixed top-0 w-full z-50 backdrop-blur-xl bg-white/90 border-b border-slate-200/50 py-4",
+    "section_title_wrapper": "mb-16 md:mb-24 flex flex-col gap-4 items-start"
+  },
+  "sections": {
+    "hero": {
+      "layout": "Relative full height (min-h-[90vh]) with background image. Left-aligned content block.",
+      "overlay": "bg-gradient-to-r from-[#0F2A5C]/90 via-[#0F2A5C]/70 to-transparent absolute inset-0 z-10",
+      "content_classes": "relative z-20 flex flex-col justify-center h-full max-w-3xl pt-32 pb-20",
+      "text_color": "text-white",
+      "instructions": "Ensure the primary CTA ('Get a Quote') uses the orange brand color. Include the mid-blue color as a subtle accent line or icon."
+    },
+    "services": {
+      "layout": "Bento Grid (Tetris Mode) - mixing tall and wide cards. Images with text overlays or crisp icons.",
+      "card_style": "Group hover effect: image scales up, dark overlay appears, text slides up.",
+      "icons": "Use @phosphor-icons/react (light weight) for architectural/tiling motifs."
+    },
+    "gallery": {
+      "layout": "Masonry grid using CSS columns (columns-1 md:columns-2 lg:columns-3 gap-6).",
+      "interaction": "Clicking an image opens a full-screen Lightbox (Shadcn Dialog customized).",
+      "image_style": "mb-6 block w-full hover:opacity-90 transition-opacity cursor-pointer border border-slate-200"
+    },
+    "reviews": {
+      "layout": "Grid of review cards (grid-cols-1 md:grid-cols-3 gap-8).",
+      "form_layout": "A sharp, simple submission form below or beside the reviews. Use the primary orange for the star rating icons."
+    },
+    "contact": {
+      "layout": "Split 50/50 layout. Left side: Form on white background. Right side: Contact info on Navy background.",
+      "info_box": "bg-[#0F2A5C] text-white p-12 lg:p-20 flex flex-col gap-8",
+      "motifs": "Include a subtle SVG geometric tiling pattern overlay on the Navy background."
+    },
+    "admin_dashboard": {
+      "layout": "Sidebar navigation (Navy bg) + main content area (Off-white bg).",
+      "tables": "Shadcn tables with sharp edges, minimal padding, highly functional.",
+      "cards": "Flat white cards with 1px border-slate-200, no rounded corners."
+    }
+  },
+  "media": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1661107259637-4e1c55462428?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwxfHxwcmVtaXVtJTIwYmF0aHJvb20lMjB0aWxpbmd8ZW58MHx8fHwxNzgxOTQ2NDg0fDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Premium modern bathroom tiling with large mirror"
+    },
+    "gallery_images": [
+      {
+        "url": "https://images.unsplash.com/photo-1471880504582-cf7e63045303?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwzfHxwcmVtaXVtJTIwYmF0aHJvb20lMjB0aWxpbmd8ZW58MHx8fHwxNzgxOTQ2NDg0fDA&ixlib=rb-4.1.0&q=85",
+        "category": "Bathroom"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1597497522150-2f50bffea452?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHw0fHxraXRjaGVuJTIwc3BsYXNoYmFjayUyMHRpbGV8ZW58MHx8fHwxNzgxOTQ2NDg0fDA&ixlib=rb-4.1.0&q=85",
+        "category": "Kitchen Splashback"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHw0fHx3b29kZW4lMjBmbG9vcmluZyUyMGxpdmluZyUyMHJvb218ZW58MHx8fHwxNzgxOTQ2NDg0fDA&ixlib=rb-4.1.0&q=85",
+        "category": "Wooden Flooring"
+      },
+      {
+        "url": "https://images.pexels.com/photos/33497140/pexels-photo-33497140.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "Outdoor / Work in progress"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1624732945502-245fa9944996?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwzfHxraXRjaGVuJTIwc3BsYXNoYmFjayUyMHRpbGV8ZW58MHx8fHwxNzgxOTQ2NDg0fDA&ixlib=rb-4.1.0&q=85",
+        "category": "Kitchen Splashback"
+      },
+      {
+        "url": "https://images.pexels.com/photos/24461264/pexels-photo-24461264.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "Wooden Flooring"
+      }
+    ]
+  },
+  "icons_library": "@phosphor-icons/react",
+  "instructions_to_main_agent": [
+    "Install the selected icon library: yarn add @phosphor-icons/react",
+    "Use standard React + Tailwind + Custom CSS for layout. Do not use generic Shadcn cards for marketing sections.",
+    "Implement the gallery as an admin-protected feature for uploads. Display images in a CSS masonry layout for the public.",
+    "Build the review form to update state instantly on submission.",
+    "Store contact form submissions to be viewed in the admin dashboard.",
+    "Respect the 'rounded-none' aesthetic across the board to maintain the craftsman/architectural precision feel.",
+    "Ensure all interactive elements have data-testid attributes.",
+    "When displaying the mid-blue color (#2A7BC2), use it for subtle accents like geometric shapes or small dividers, letting Navy and Orange drive the primary visual hierarchy."
+  ]
+}
